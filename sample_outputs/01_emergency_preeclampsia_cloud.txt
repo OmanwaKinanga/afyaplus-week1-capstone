@@ -1,0 +1,16 @@
+--- Parsed triage result ---
+{
+  "is_critical_emergency": true,
+  "detected_symptoms": [
+    "Severe headache",
+    "Blurred vision",
+    "Swelling of hands and face"
+  ],
+  "clinical_reasoning_summary": "The reported symptoms in late pregnancy require emergency routing.",
+  "routing_destination": "EMERGENCY"
+}
+
+--- Routing decision ---
+ESCALATE IMMEDIATELY: alert on-call clinician, advise patient to go to the nearest emergency department.
+
+(engine: cloud, time: 2.44s)

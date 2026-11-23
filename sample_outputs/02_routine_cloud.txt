@@ -1,0 +1,15 @@
+--- Parsed triage result ---
+{
+  "is_critical_emergency": false,
+  "detected_symptoms": [
+    "mild cough",
+    "runny nose"
+  ],
+  "clinical_reasoning_summary": "The reported symptoms do not indicate a life-threatening emergency, so this is routed to general triage.",
+  "routing_destination": "GENERAL_TRIAGE"
+}
+
+--- Routing decision ---
+ROUTE TO GENERAL TRIAGE: queue for clinician review within standard SLA.
+
+(engine: cloud, time: 2.22s)

@@ -1,4 +1,4 @@
-$ python app.py "I am 34 weeks pregnant. I have had a pounding headache since yesterday, my vision is blurred and both my hands and face are very swollen."
+(venv) [omanwa@my-fedora-pc afyaplus]$ python app.py "I am 34 weeks pregnant. I have had a pounding headache since yesterday, my vision is blurred and both my hands and face are very swollen."
 
 --- Parsed triage result ---
 {

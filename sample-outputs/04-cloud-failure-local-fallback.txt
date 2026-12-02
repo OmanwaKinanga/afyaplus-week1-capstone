@@ -1,4 +1,4 @@
-$ OPENAI_BASE_URL=http://127.0.0.1:9 python app.py "My wife has severe abdominal pain and is bleeding heavily."
+(venv) [omanwa@my-fedora-pc afyaplus]$ OPENAI_BASE_URL=http://127.0.0.1:9 python app.py "My wife has severe abdominal pain and is bleeding heavily."
 
 [WARN] cloud failed (APIConnectionError: Connection error.) -> falling back to local
 --- Parsed triage result ---

@@ -1,8 +1,11 @@
+$ python app.py "My husband is 58 and suddenly has crushing chest pain going into his left arm, and he is sweating a lot."
+
 --- Parsed triage result ---
 {
   "is_critical_emergency": true,
   "detected_symptoms": [
-    "severe chest pain",
+    "crushing chest pain",
+    "pain radiating into the left arm",
     "heavy sweating"
   ],
   "clinical_reasoning_summary": "The reported symptoms warrant emergency routing.",
@@ -12,4 +15,4 @@
 --- Routing decision ---
 ESCALATE IMMEDIATELY: alert on-call clinician, advise patient to go to the nearest emergency department.
 
-(engine: cloud, time: 2.01s)
+(engine: cloud, time: 3.52s)

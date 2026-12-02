@@ -1,2 +1,0 @@
-[WARN] cloud failed (APIConnectionError: Connection error.) -> falling back to local
-[ERROR] both cloud and local failed. Local error: KeyError('is_critical_emergency'). Cloud error: APIConnectionError: Connection error.

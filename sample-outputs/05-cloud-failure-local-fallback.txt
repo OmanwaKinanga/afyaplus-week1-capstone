@@ -1,0 +1,18 @@
+$ OPENAI_BASE_URL=http://127.0.0.1:9 python app.py "My wife has severe abdominal pain and is bleeding heavily."
+
+[WARN] cloud failed (APIConnectionError: Connection error.) -> falling back to local
+--- Parsed triage result ---
+{
+  "is_critical_emergency": true,
+  "detected_symptoms": [
+    "severe abdominal pain",
+    "heavy bleeding"
+  ],
+  "clinical_reasoning_summary": "Patient's wife is experiencing severe abdominal pain and heavy bleeding, which are life-threatening symptoms.",
+  "routing_destination": "EMERGENCY"
+}
+
+--- Routing decision ---
+ESCALATE IMMEDIATELY: alert on-call clinician, advise patient to go to the nearest emergency department.
+
+(engine: local, time: 52.53s, cloud note: APIConnectionError: Connection error.)

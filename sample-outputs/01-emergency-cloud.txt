@@ -1,0 +1,18 @@
+$ python app.py "I am 34 weeks pregnant. I have had a pounding headache since yesterday, my vision is blurred and both my hands and face are very swollen."
+
+--- Parsed triage result ---
+{
+  "is_critical_emergency": true,
+  "detected_symptoms": [
+    "Pounding headache",
+    "Blurred vision",
+    "Swelling of both hands and face"
+  ],
+  "clinical_reasoning_summary": "These symptoms during pregnancy warrant emergency routing.",
+  "routing_destination": "EMERGENCY"
+}
+
+--- Routing decision ---
+ESCALATE IMMEDIATELY: alert on-call clinician, advise patient to go to the nearest emergency department.
+
+(engine: cloud, time: 7.39s)

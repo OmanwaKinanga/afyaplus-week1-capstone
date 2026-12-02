@@ -28,7 +28,7 @@ CLOUD_MODEL = os.getenv("CLOUD_MODEL", "gpt-6-luna")   # brief suggested gpt-4o-
 LOCAL_MODEL = os.getenv("LOCAL_MODEL", "llama3.2")  # or "mistral"
 CLOUD_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")
 OLLAMA_URL = os.getenv("OLLAMA_HOST", "http://localhost:11434")
-TIMEOUT = float(os.getenv("REQUEST_TIMEOUT", "10.0"))       # brief: max 4s -> set REQUEST_TIMEOUT=4.0 for that
+TIMEOUT = float(os.getenv("REQUEST_TIMEOUT", "4.0"))        # brief: cloud timeout max 4s
 LOCAL_TIMEOUT = float(os.getenv("LOCAL_TIMEOUT", "120.0"))  # local CPU models are slower
 
 # Phase 4: strict schema for the cloud Responses API (same fields as the brief)
